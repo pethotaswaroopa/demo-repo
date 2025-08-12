@@ -1,2 +1,1 @@
-"Hello GitHub!" 
-"This is my second change" 
+"Hello Github!"
